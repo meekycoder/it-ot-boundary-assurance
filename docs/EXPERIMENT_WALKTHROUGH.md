@@ -3,7 +3,7 @@
 ## Phase 1: Topology Provisioning
 - `it-workstation` (172.28.10.10, Purdue Level 4)
 - `ot-jump-host` (172.28.10.20 / 172.28.30.20, Purdue Level 3.5 boundary)
-- `brc-controller` -> `plc-controller` (172.28.30.30:502, Purdue Level 1 Basic Control)
+- `plc-controller` (172.28.30.30:502, Purdue Level 1 Basic Control)
 
 ## Phase 2: Controlled Exploitation & Telemetry
 
