@@ -3,7 +3,7 @@
 ## Phase 1: Topology Provisioning
 - `it-workstation` (172.28.10.10, Purdue Level 4)
 - `ot-jump-host` (172.28.10.20 / 172.28.30.20, Purdue Level 3.5 boundary)
-- `-plc-controller` (172.28.30.30:502, Purdue Level 1 Modbus-TCP simulator)
+- `brc-controller` -> `plc-controller` (172.28.30.30:502, Purdue Level 1 Basic Control)
 
 ## Phase 2: Controlled Exploitation & Telemetry
 
@@ -61,7 +61,7 @@ After Write  HR[0..1]: (2850, 0)
 ## Phase 3: CIS Hardening & Automated Assurance (phase3_assurance_report.json)
 ```json
 {
-  "timestamp_utc": "2026-12-06T07:26:31.676320+00:00",
+  "timestamp_utc": "2026-12-06T08:25:34.519589+00:00",
   "overall_status": "PASS",
   "checks": [
     {
@@ -92,6 +92,18 @@ After Write  HR[0..1]: (2850, 0)
       "control": "Boundary Firewall FORWARD Default DROP",
       "expected": "-P FORWARD DROP",
       "actual": "-P FORWARD DROP",
+      "pass": true
+    },
+    {
+      "control": "Boundary Egress Filter: TCP/502 Dropped to OT Subnet",
+      "expected": "-A OUTPUT -d 172.28.30.0/24 -p tcp -m tcp --dport 502 -j DROP",
+      "actual": "-A OUTPUT -d 172.28.30.0/24 -p tcp -m tcp --dport 502 -j DROP",
+      "pass": true
+    },
+    {
+      "control": "Defense-in-Depth: Direct Jump-Host TCP/502 Egress Blocked",
+      "expected": "Non-zero exit (connection timedout/dropped)",
+      "actual": "rc=1",
       "pass": true
     },
     {

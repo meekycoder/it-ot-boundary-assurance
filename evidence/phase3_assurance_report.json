@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-06T07:26:31.676320+00:00",
+  "timestamp_utc": "2026-12-06T08:25:34.519589+00:00",
   "overall_status": "PASS",
   "checks": [
     {
@@ -30,6 +30,18 @@
       "control": "Boundary Firewall FORWARD Default DROP",
       "expected": "-P FORWARD DROP",
       "actual": "-P FORWARD DROP",
+      "pass": true
+    },
+    {
+      "control": "Boundary Egress Filter: TCP/502 Dropped to OT Subnet",
+      "expected": "-A OUTPUT -d 172.28.30.0/24 -p tcp -m tcp --dport 502 -j DROP",
+      "actual": "-A OUTPUT -d 172.28.30.0/24 -p tcp -m tcp --dport 502 -j DROP",
+      "pass": true
+    },
+    {
+      "control": "Defense-in-Depth: Direct Jump-Host TCP/502 Egress Blocked",
+      "expected": "Non-zero exit (connection timedout/dropped)",
+      "actual": "rc=1",
       "pass": true
     },
     {
