@@ -1,0 +1,49 @@
+services:
+  it-workstation:
+    build: ./lab/it-workstation
+    container_name: it-workstation
+    hostname: it-workstation
+    cap_add:
+      - NET_ADMIN
+    networks:
+      it_net:
+        ipv4_address: 172.28.10.10
+    command: bash -c "ip route add 172.28.30.0/24 via 172.28.10.20 && sleep infinity"
+
+  ot-jump-host:
+    build: ./lab/jump-host
+    container_name: ot-jump-host
+    hostname: ot-jump-host
+    cap_add:
+      - NET_ADMIN
+    sysctls:
+      - net.ipv4.ip_forward=1
+    networks:
+      it_net:
+        ipv4_address: 172.28.10.20
+      ot_net:
+        ipv4_address: 172.28.30.20
+
+  plc-controller:
+    image: python:3.12-slim
+    container_name: plc-controller
+    hostname: plc-controller
+    volumes:
+      - ./lab/plc/plc_server.py:/app/plc_server.py:ro
+    networks:
+      ot_net:
+        ipv4_address: 172.28.30.30
+    command: ["python3", "/app/plc_server.py"]
+
+networks:
+  it_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.10.0/24
+  ot_net:
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.28.30.0/24

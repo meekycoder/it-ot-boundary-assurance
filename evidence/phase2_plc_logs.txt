@@ -1,0 +1,6 @@
+[PLC] Ready on 0.0.0.0:502 | HR[0]=1500, HR[1]=1
+[PLC] Connection from 172.28.30.20:40156
+[PLC] READ HR[0:2] -> [1500, 1] by 172.28.30.20
+[PLC] WRITE HR[0]: 1500 -> 2850 by 172.28.30.20
+[PLC] WRITE HR[1]: 1 -> 0 by 172.28.30.20
+[PLC] READ HR[0:2] -> [2850, 0] by 172.28.30.20

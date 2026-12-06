@@ -1,0 +1,16 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-03 16:55 UTC
+Nmap scan report for ot-jump-host.it-ot-boundary-assurance_it_net (172.28.10.20)
+Host is up (0.00053s latency).
+
+PORT    STATE  SERVICE
+22/tcp  open   ssh
+502/tcp closed mbap
+
+Nmap scan report for 172.28.30.30
+Host is up.
+
+PORT    STATE    SERVICE
+22/tcp  filtered ssh
+502/tcp filtered mbap
+
+Nmap done: 2 IP addresses (2 hosts up) scanned in 1.26 seconds

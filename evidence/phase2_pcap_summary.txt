@@ -1,0 +1,45 @@
+16:55:11.954423 IP 172.28.10.10.43820 > 172.28.30.30.502: Flags [S], seq 38224914, win 64240, options [mss 1460,sackOK,TS val 2785540717 ecr 0,nop,wscale 7], length 0
+16:55:13.007227 IP 172.28.10.10.43820 > 172.28.30.30.502: Flags [S], seq 38224914, win 64240, options [mss 1460,sackOK,TS val 2785541770 ecr 0,nop,wscale 7], length 0
+16:55:13.055209 IP 172.28.10.10.43822 > 172.28.30.30.502: Flags [S], seq 1813765034, win 64240, options [mss 1460,sackOK,TS val 919833810 ecr 0,nop,wscale 7], length 0
+16:55:29.207246 IP 172.28.10.10.40228 > 172.28.30.30.502: Flags [S], seq 1326927815, win 64240, options [mss 1460,sackOK,TS val 2576780796 ecr 0,nop,wscale 7], length 0
+16:55:30.223102 IP 172.28.10.10.40228 > 172.28.30.30.502: Flags [S], seq 1326927815, win 64240, options [mss 1460,sackOK,TS val 2576781812 ecr 0,nop,wscale 7], length 0
+16:55:31.247232 IP 172.28.10.10.40228 > 172.28.30.30.502: Flags [S], seq 1326927815, win 64240, options [mss 1460,sackOK,TS val 2576782836 ecr 0,nop,wscale 7], length 0
+16:55:32.271283 IP 172.28.10.10.40228 > 172.28.30.30.502: Flags [S], seq 1326927815, win 64240, options [mss 1460,sackOK,TS val 2576783860 ecr 0,nop,wscale 7], length 0
+16:55:33.295164 IP 172.28.10.10.40228 > 172.28.30.30.502: Flags [S], seq 1326927815, win 64240, options [mss 1460,sackOK,TS val 2576784884 ecr 0,nop,wscale 7], length 0
+16:58:16.679362 IP 172.28.30.20.48620 > 172.28.30.30.502: Flags [S], seq 116792990, win 64240, options [mss 1460,sackOK,TS val 1442686638 ecr 0,nop,wscale 7], length 0
+16:58:16.679381 IP 172.28.30.30.502 > 172.28.30.20.48620: Flags [S.], seq 2496650277, ack 116792991, win 65160, options [mss 1460,sackOK,TS val 2109007081 ecr 1442686638,nop,wscale 7], length 0
+16:58:16.679392 IP 172.28.30.20.48620 > 172.28.30.30.502: Flags [.], ack 1, win 502, options [nop,nop,TS val 1442686638 ecr 2109007081], length 0
+16:58:16.679532 IP 172.28.30.20.48620 > 172.28.30.30.502: Flags [P.], seq 1:13, ack 1, win 502, options [nop,nop,TS val 1442686638 ecr 2109007081], length 12
+16:58:16.679538 IP 172.28.30.30.502 > 172.28.30.20.48620: Flags [.], ack 13, win 509, options [nop,nop,TS val 2109007081 ecr 1442686638], length 0
+16:58:16.680348 IP 172.28.30.30.502 > 172.28.30.20.48620: Flags [F.], seq 1, ack 13, win 509, options [nop,nop,TS val 2109007082 ecr 1442686638], length 0
+16:58:16.681073 IP 172.28.30.20.48620 > 172.28.30.30.502: Flags [.], ack 2, win 502, options [nop,nop,TS val 1442686640 ecr 2109007082], length 0
+16:58:16.684194 IP 172.28.30.20.48620 > 172.28.30.30.502: Flags [F.], seq 13, ack 2, win 502, options [nop,nop,TS val 1442686643 ecr 2109007082], length 0
+16:58:16.684205 IP 172.28.30.30.502 > 172.28.30.20.48620: Flags [.], ack 14, win 509, options [nop,nop,TS val 2109007086 ecr 1442686643], length 0
+16:58:47.641555 IP 172.28.30.20.44374 > 172.28.30.30.502: Flags [S], seq 373891061, win 64240, options [mss 1460,sackOK,TS val 4160384631 ecr 0,nop,wscale 7], length 0
+16:58:47.641616 IP 172.28.30.30.502 > 172.28.30.20.44374: Flags [S.], seq 2553370371, ack 373891062, win 65160, options [mss 1460,sackOK,TS val 1412727356 ecr 4160384631,nop,wscale 7], length 0
+16:58:47.641629 IP 172.28.30.20.44374 > 172.28.30.30.502: Flags [.], ack 1, win 502, options [nop,nop,TS val 4160384631 ecr 1412727356], length 0
+16:58:47.641765 IP 172.28.30.20.44374 > 172.28.30.30.502: Flags [P.], seq 1:13, ack 1, win 502, options [nop,nop,TS val 4160384631 ecr 1412727356], length 12
+16:58:47.641773 IP 172.28.30.30.502 > 172.28.30.20.44374: Flags [.], ack 13, win 509, options [nop,nop,TS val 1412727356 ecr 4160384631], length 0
+16:58:47.643854 IP 172.28.30.30.502 > 172.28.30.20.44374: Flags [F.], seq 1, ack 13, win 509, options [nop,nop,TS val 1412727358 ecr 4160384631], length 0
+16:58:47.644090 IP 172.28.30.20.44374 > 172.28.30.30.502: Flags [.], ack 2, win 502, options [nop,nop,TS val 4160384634 ecr 1412727358], length 0
+16:58:47.746780 IP 172.28.30.20.44374 > 172.28.30.30.502: Flags [F.], seq 13, ack 2, win 502, options [nop,nop,TS val 4160384736 ecr 1412727358], length 0
+16:58:47.746821 IP 172.28.30.30.502 > 172.28.30.20.44374: Flags [.], ack 14, win 509, options [nop,nop,TS val 1412727461 ecr 4160384736], length 0
+17:00:45.809310 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [S], seq 1354134915, win 64240, options [mss 1460,sackOK,TS val 1312958177 ecr 0,nop,wscale 7], length 0
+17:00:45.809411 IP 172.28.30.30.502 > 172.28.30.20.40156: Flags [S.], seq 789776365, ack 1354134916, win 65160, options [mss 1460,sackOK,TS val 136441341 ecr 1312958177,nop,wscale 7], length 0
+17:00:45.809424 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [.], ack 1, win 502, options [nop,nop,TS val 1312958177 ecr 136441341], length 0
+17:00:45.809571 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [P.], seq 1:13, ack 1, win 502, options [nop,nop,TS val 1312958177 ecr 136441341], length 12
+17:00:45.809578 IP 172.28.30.30.502 > 172.28.30.20.40156: Flags [.], ack 13, win 509, options [nop,nop,TS val 136441341 ecr 1312958177], length 0
+17:00:45.811382 IP 172.28.30.30.502 > 172.28.30.20.40156: Flags [P.], seq 1:14, ack 13, win 509, options [nop,nop,TS val 136441343 ecr 1312958177], length 13
+17:00:45.811392 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [.], ack 14, win 502, options [nop,nop,TS val 1312958179 ecr 136441343], length 0
+17:00:45.910213 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [P.], seq 13:25, ack 14, win 502, options [nop,nop,TS val 1312958278 ecr 136441343], length 12
+17:00:45.910284 IP 172.28.30.30.502 > 172.28.30.20.40156: Flags [P.], seq 14:26, ack 25, win 509, options [nop,nop,TS val 136441442 ecr 1312958278], length 12
+17:00:45.910293 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [.], ack 26, win 502, options [nop,nop,TS val 1312958278 ecr 136441442], length 0
+17:00:46.010595 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [P.], seq 25:37, ack 26, win 502, options [nop,nop,TS val 1312958378 ecr 136441442], length 12
+17:00:46.010657 IP 172.28.30.30.502 > 172.28.30.20.40156: Flags [P.], seq 26:38, ack 37, win 509, options [nop,nop,TS val 136441542 ecr 1312958378], length 12
+17:00:46.010664 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [.], ack 38, win 502, options [nop,nop,TS val 1312958378 ecr 136441542], length 0
+17:00:46.111110 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [P.], seq 37:49, ack 38, win 502, options [nop,nop,TS val 1312958479 ecr 136441542], length 12
+17:00:46.111196 IP 172.28.30.30.502 > 172.28.30.20.40156: Flags [P.], seq 38:51, ack 49, win 509, options [nop,nop,TS val 136441643 ecr 1312958479], length 13
+17:00:46.111204 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [.], ack 51, win 502, options [nop,nop,TS val 1312958479 ecr 136441643], length 0
+17:00:46.211570 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [F.], seq 49, ack 51, win 502, options [nop,nop,TS val 1312958579 ecr 136441643], length 0
+17:00:46.212394 IP 172.28.30.30.502 > 172.28.30.20.40156: Flags [F.], seq 51, ack 50, win 509, options [nop,nop,TS val 136441744 ecr 1312958579], length 0
+17:00:46.212410 IP 172.28.30.20.40156 > 172.28.30.30.502: Flags [.], ack 52, win 502, options [nop,nop,TS val 1312958580 ecr 136441744], length 0

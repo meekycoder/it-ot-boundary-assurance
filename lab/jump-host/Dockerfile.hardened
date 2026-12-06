@@ -1,0 +1,15 @@
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    openssh-server iproute2 iptables iputils-ping python3 && \
+    mkdir -p /var/run/sshd && useradd -m -s /bin/bash otadmin && \
+    passwd -l root && passwd -l otadmin && \
+    sed -i "s/#PermitRootLogin prohibit-password/PermitRootLogin no/" /etc/ssh/sshd_config && \
+    sed -i "s/#PasswordAuthentication yes/PasswordAuthentication no/" /etc/ssh/sshd_config && \
+    echo "PermitEmptyPasswords no" >> /etc/ssh/sshd_config && \
+    echo "MaxAuthTries 3" >> /etc/ssh/sshd_config && \
+    chmod 640 /etc/shadow && chown root:shadow /etc/shadow && \
+    apt-get clean && rm -rf /var/lib/apt/lists/*
+COPY entrypoint.sh /entrypoint.sh
+RUN chmod +x /entrypoint.sh
+EXPOSE 22
+CMD ["/entrypoint.sh"]

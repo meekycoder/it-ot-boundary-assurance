@@ -1,0 +1,10 @@
+=== SSHD CONFIG ===
+PermitRootLogin yes
+PasswordAuthentication yes
+=== SHADOW PERMS ===
+-rw-r--r-- 1 root shadow 716 Dec  3 16:35 /etc/shadow
+=== IP FORWARD ===
+net.ipv4.ip_forward = 1
+=== IPTABLES FORWARD ===
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         

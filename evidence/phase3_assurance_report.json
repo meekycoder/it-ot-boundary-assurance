@@ -1,0 +1,42 @@
+{
+  "timestamp_utc": "2026-12-06T07:26:31.676320+00:00",
+  "overall_status": "PASS",
+  "checks": [
+    {
+      "control": "CIS-3.1.1 IPv4 Forwarding Disabled",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "control": "CIS-5.2.8 PermitRootLogin Disabled",
+      "expected": "permitrootlogin no",
+      "actual": "permitrootlogin no",
+      "pass": true
+    },
+    {
+      "control": "CIS-5.2.11 PasswordAuthentication Disabled",
+      "expected": "passwordauthentication no",
+      "actual": "passwordauthentication no",
+      "pass": true
+    },
+    {
+      "control": "CIS-6.1.3 /etc/shadow Mode 640",
+      "expected": "640",
+      "actual": "640",
+      "pass": true
+    },
+    {
+      "control": "Boundary Firewall FORWARD Default DROP",
+      "expected": "-P FORWARD DROP",
+      "actual": "-P FORWARD DROP",
+      "pass": true
+    },
+    {
+      "control": "Attack Replay: Red Team Pivot + Modbus Tamper Blocked",
+      "expected": "Non-zero exit (SSH authentication denied)",
+      "actual": "rc=255 | otadmin@172.28.10.20: Permission denied (publickey).",
+      "pass": true
+    }
+  ]
+}
